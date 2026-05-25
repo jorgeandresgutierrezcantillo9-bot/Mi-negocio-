@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tito Feijoo Autopartes - Suspensión, Frenos y Dirección</title>
+    <!-- Tailwind CSS para diseño moderno -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons para iconografía -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-neutral-950 text-white min-h-screen flex flex-col justify-between overflow-x-hidden bg-grid">
+
+    <!-- HEADER / LOGO IDÉNTICO AL ORIGINAL -->
+    <header class="w-full py-8 px-4 flex justify-center items-center bg-neutral-900/80 backdrop-blur-md border-b border-neutral-800 sticky top-0 z-50">
+        <div class="max-w-xl w-full flex flex-col items-center">
+            <!-- SVG de Alta Fidelidad Recreando Fielmente el Logo del Cliente -->
+            <svg class="w-full max-w-[360px] h-auto" viewBox="0 0 350 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Barra Superior Roja -->
+                <rect x="52" y="44" width="246" height="5" fill="#FF2E2E"/>
+                
+                <!-- Palabra TITO (Fusión Compacta en Bloque Rojo) -->
+                <!-- T -->
+                <path d="M62 49V90H71V49H62Z" fill="#FF2E2E"/>
+                <!-- I -->
+                <path d="M78 49V90H86V49H78Z" fill="#FF2E2E"/>
+                <!-- T -->
+                <path d="M93 49V90H102V49H93Z" fill="#FF2E2E"/>
+                <!-- O -->
+                <path d="M115 49H125C129.5 49 133 52.5 133 57V82C133 86.5 129.5 90 125 90H115C110.5 90 107 86.5 107 82V57C107 52.5 110.5 49 115 49ZM124 57H116V82H124V57Z" fill="#FF2E2E"/>
+
+                <!-- Isotipo Central: Silueta del Caballo Rojo del Logotipo -->
+                <path d="M152 30C152 30 150 48 140 51C140 51 142 74 142 90C142 101 148 111 158 115C168 111 174 101 174 90C174 74 176 51 176 51C166 48 164 30 164 30L159 39.5H157L152 30Z" fill="#FF2E2E"/>
+
+                <!-- Barra Inferior Negra (Con borde blanco de contraste para visualizarse en fondo oscuro) -->
+                <rect x="52" y="93" width="180" height="5" fill="#FFFFFF"/>
+
+                <!-- Palabra FEIJOO (Bloque Negro con Borde Blanco de Alta Visibilidad para Fondo Negro) -->
+                <!-- F (Conectada a la base) -->
+                <path d="M187 53H202V61H195V71H201V79H195V93H187V53Z" fill="#FFFFFF"/>
+                <!-- E -->
+                <path d="M207 53H221V61H215V69H220V77H215V85H221V93H207V53Z" fill="#FFFFFF"/>
+                <!-- I -->
+                <path d="M227 53H235V93H227V53Z" fill="#FFFFFF"/>
+                <!-- J (Conectada a la base) -->
+                <path d="M246 53V85C246 90.5 242.5 94 236 94H235V86C238 86 238 85 238 83V53H246Z" fill="#FFFFFF"/>
+                <!-- O -->
+                <path d="M256 53H266C270.5 53 274 56.5 274 61V85C274 89.5 270.5 93 266 93H256C251.5 93 248 89.5 248 85V61C248 56.5 251.5 53 256 53ZM265 61H257V85H265V61Z" fill="#FFFFFF"/>
+                <!-- O -->
+                <path d="M282 53H292C296.5 53 300 56.5 300 61V85C300 89.5 296.5 93 292 93H282C277.5 93 274 89.5 274 85V61C274 56.5 277.5 53 282 53ZM291 61H283V85H291V61Z" fill="#FFFFFF"/>
+
+                <!-- Palabra AUTOPARTES (Alineada perfectamente con espacio amplio de tracking) -->
+                <text x="52" y="112" font-family="'Montserrat', sans-serif" font-weight="900" font-size="13" fill="#FFFFFF" letter-spacing="10">AUTOPARTES</text>
+            </svg>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 py-10 md:py-16">
+        
+        <!-- Slogan Principal Súper Impactante -->
+        <div class="text-center mb-16">
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-black uppercase tracking-wider text-white mb-4">
+                El Control Total <span class="text-[#FF2E2E]">en tus Manos</span>
+            </h1>
+            <p class="text-neutral-400 text-lg md:text-xl max-w-2xl mx-auto font-medium">
+                Todo lo que tu vehículo necesita en sistemas de alta seguridad y rendimiento.
+            </p>
+        </div>
+
+        <!-- LAS TRES CATEGORÍAS PRINCIPALES (Tarjetas Modernas con Efectos) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+            <!-- SUSPENSIÓN -->
+            <div class="group bg-neutral-900/50 hover:bg-neutral-900 border border-neutral-800 hover:border-[#FF2E2E] rounded-2xl p-8 transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-[#FF2E2E]/10 text-[#FF2E2E] rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                    <i data-lucide="shield-alert" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold uppercase tracking-wide mb-3 text-white">Suspensión</h3>
+                <p class="text-neutral-400 text-sm leading-relaxed">
+                    Amortiguadores, espirales y bases diseñados para absorber cada imperfección y brindar máxima estabilidad en ruta.
+                </p>
+                <div class="mt-6 w-12 h-1 bg-neutral-800 group-hover:w-24 group-hover:bg-[#FF2E2E] transition-all duration-300"></div>
+            </div>
+
+            <!-- FRENOS -->
+            <div class="group bg-neutral-900/50 hover:bg-neutral-900 border border-neutral-800 hover:border-[#FF2E2E] rounded-2xl p-8 transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-[#FF2E2E]/10 text-[#FF2E2E] rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                    <i data-lucide="disc" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold uppercase tracking-wide mb-3 text-white">Frenos</h3>
+                <p class="text-neutral-400 text-sm leading-relaxed">
+                    Pastillas, discos y cilindros de freno con tecnología de alta fricción para un frenado inmediato y seguro.
+                </p>
+                <div class="mt-6 w-12 h-1 bg-neutral-800 group-hover:w-24 group-hover:bg-[#FF2E2E] transition-all duration-300"></div>
+            </div>
+
+            <!-- DIRECCIÓN -->
+            <div class="group bg-neutral-900/50 hover:bg-neutral-900 border border-neutral-800 hover:border-[#FF2E2E] rounded-2xl p-8 transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-[#FF2E2E]/10 text-[#FF2E2E] rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                    <i data-lucide="compass" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold uppercase tracking-wide mb-3 text-white">Dirección</h3>
+                <p class="text-neutral-400 text-sm leading-relaxed">
+                    Terminales, rótulas y cajetines que garantizan una respuesta suave, precisa y total dominio del camino.
+                </p>
+                <div class="mt-6 w-12 h-1 bg-neutral-800 group-hover:w-24 group-hover:bg-[#FF2E2E] transition-all duration-300"></div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN: DIAGNÓSTICO INTELIGENTE GEMINI AI -->
+        <section class="bg-gradient-to-br from-neutral-950 via-neutral-900 to-neutral-950 border-2 border-[#FF2E2E]/30 rounded-3xl p-6 md:p-10 mb-20 shadow-xl shadow-[#FF2E2E]/5">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <span class="bg-[#FF2E2E]/10 text-[#FF2E2E] font-bold text-xs uppercase px-3 py-1.5 rounded-full tracking-widest border border-[#FF2E2E]/20">Asistente Inteligente</span>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-extrabold uppercase mt-3 tracking-wide text-white">
+                        ✨ Diagnóstico de Fallas Inteligente ✨
+                    </h2>
+                    <p class="text-neutral-400 text-sm md:text-base mt-2 max-w-2xl mx-auto">
+                        ¿Sientes algún comportamiento extraño en tu vehículo? Describe el síntoma y nuestra IA te orientará sobre la falla y la solución perfecta en nuestro inventario.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    <!-- Formulario de Diagnóstico -->
+                    <div class="bg-neutral-900/60 border border-neutral-800 rounded-2xl p-6 space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1.5">1. Marca de Vehículo</label>
+                            <select id="vehicle-brand" class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-neutral-200 focus:outline-none focus:border-[#FF2E2E] transition-colors font-semibold">
+                                <option value="Chevrolet">CHEVROLET</option>
+                                <option value="Toyota">TOYOTA</option>
+                                <option value="Hyundai">HYUNDAI</option>
+                                <option value="Kia">KIA</option>
+                                <option value="Mitsubishi">MITSUBISHI</option>
+                                <option value="Honda">HONDA</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1.5">2. Modelo y Año</label>
+                            <input id="vehicle-model" type="text" placeholder="Ej. Hilux 2018 o Accent 2015" class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-neutral-200 placeholder-neutral-600 focus:outline-none focus:border-[#FF2E2E] transition-colors font-semibold shadow-inner" />
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1.5">3. Describe el Síntoma</label>
+                            <textarea id="symptom-desc" rows="4" placeholder="Ej. Vibra el volante cuando freno a más de 80 km/h o escucho un golpe seco en la rueda derecha..." class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-neutral-200 placeholder-neutral-600 focus:outline-none focus:border-[#FF2E2E] transition-colors font-semibold resize-none shadow-inner"></textarea>
+                        </div>
+
+                        <button id="btn-analyze" onclick="analyzeSymptom()" class="w-full bg-gradient-to-r from-red-600 to-[#FF2E2E] hover:from-red-500 hover:to-red-600 font-bold py-4 rounded-xl flex items-center justify-center gap-2 tracking-wide transition-all duration-300 transform active:scale-95 shadow-lg shadow-[#FF2E2E]/20">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            <span>ANALIZAR FALLA CON IA</span>
+                        </button>
+                    </div>
+
+                    <!-- Panel de Resultados de IA -->
+                    <div id="ai-results-panel" class="bg-neutral-900/60 border border-neutral-800 rounded-2xl p-6 min-h-[350px] flex flex-col justify-center items-center text-center relative overflow-hidden">
+                        
+                        <!-- Estado Inicial / Vacío -->
+                        <div id="ai-state-empty" class="space-y-3">
+                            <div class="w-16 h-16 bg-neutral-850 rounded-full flex items-center justify-center mx-auto border border-neutral-800">
+                                <i data-lucide="cpu" class="w-8 h-8 text-neutral-500 animate-pulse"></i>
+                            </div>
+                            <h4 class="font-bold text-lg text-neutral-300 uppercase">Esperando Datos</h4>
+                            <p class="text-neutral-500 text-sm max-w-xs">Ingresa los síntomas de tu carro a la izquierda para generar un diagnóstico instantáneo.</p>
+                        </div>
+
+                        <!-- Estado Cargando -->
+                        <div id="ai-state-loading" class="hidden space-y-4">
+                            <div class="relative w-16 h-16 mx-auto">
+                                <div class="absolute inset-0 rounded-full border-4 border-neutral-800 border-t-[#FF2E2E] animate-spin"></div>
+                            </div>
+                            <h4 class="font-bold text-lg text-neutral-200 uppercase tracking-widest">Escaneando Mecánica</h4>
+                            <p class="text-neutral-400 text-sm animate-pulse">Nuestra IA está analizando los componentes compatibles...</p>
+                        </div>
+
+                        <!-- Estado Resultado Completo -->
+                        <div id="ai-state-result" class="hidden w-full text-left space-y-5">
+                            <div class="flex items-center justify-between border-b border-neutral-800 pb-3">
+                                <span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider flex items-center gap-1.5">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                                    Diagnóstico Generado
+                                </span>
+                                <span id="result-badge-system" class="bg-[#FF2E2E]/10 text-[#FF2E2E] border border-[#FF2E2E]/20 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                                    Frenos
+                                </span>
+                            </div>
+
+                            <!-- Contenedor del diagnóstico HTML generado -->
+                            <div id="diagnostic-html" class="text-neutral-300 text-sm leading-relaxed space-y-3">
+                                <!-- Se inyectará por JS -->
+                            </div>
+
+                            <!-- Visualizador Técnico (Generado por IA) -->
+                            <div id="visualizer-container" class="hidden bg-neutral-950 border border-neutral-800 rounded-xl p-4 text-center">
+                                <p class="text-xs text-neutral-500 uppercase tracking-widest mb-2 font-bold">✨ Esquema Técnico Tridimensional ✨</p>
+                                <div id="visualizer-loading" class="hidden py-6 text-neutral-500 text-xs animate-pulse">Dibujando componente automotriz recomendado...</div>
+                                <img id="visualizer-img" class="mx-auto rounded-lg max-h-48 object-contain border border-neutral-800 shadow-sm hidden" src="" alt="Esquema Técnico">
+                            </div>
+
+                            <!-- Botones Adicionales del Diagnóstico -->
+                            <div class="grid grid-cols-2 gap-3 pt-2">
+                                <button id="btn-tts" onclick="speakDiagnostic()" class="flex items-center justify-center gap-2 bg-neutral-800 hover:bg-neutral-750 text-white font-bold py-3 px-4 rounded-xl text-xs uppercase tracking-wider transition-colors border border-neutral-700">
+                                    <i data-lucide="volume-2" class="w-4 h-4"></i>
+                                    <span>Escuchar Reporte</span>
+                                </button>
+                                <button id="btn-draw" onclick="generateSpareVisual()" class="flex items-center justify-center gap-2 bg-neutral-800 hover:bg-neutral-750 text-white font-bold py-3 px-4 rounded-xl text-xs uppercase tracking-wider transition-colors border border-neutral-700">
+                                    <i data-lucide="image" class="w-4 h-4"></i>
+                                    <span>Esquema Técnico</span>
+                                </button>
+                            </div>
+
+                            <a id="btn-whatsapp-consult" href="#" target="_blank" class="flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-4 rounded-xl text-sm uppercase tracking-wider transition-all transform active:scale-95 shadow-md shadow-emerald-600/10">
+                                <i class="w-5 h-5"><svg viewBox="0 0 24 24" fill="currentColor" class="w-full h-full"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.01 14.069.99 11.45.99c-5.438 0-9.863 4.373-9.867 9.801-.001 1.73.475 3.424 1.378 4.92L1.93 21.13l5.836-1.51c1.52.88 3.036 1.334 4.881 1.334z"/></svg></i>
+                                <span>Solicitar Repuesto Recomendado</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MARCAS DE PRESTIGIO ALIADAS -->
+        <div class="bg-neutral-900/40 border border-neutral-800 rounded-3xl p-8 mb-20 shadow-sm">
+            <h2 class="text-center text-xl md:text-2xl font-bold uppercase tracking-widest text-[#FF2E2E] mb-8">
+                Marcas Originales y de Alto Rendimiento
+            </h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-4 items-center">
+                <!-- Marca: Mando -->
+                <div class="bg-neutral-950 border border-neutral-800 rounded-xl p-4 flex flex-col items-center justify-center hover:bg-[#FF2E2E]/5 transition-all duration-200">
+                    <span class="font-extrabold text-lg md:text-xl text-neutral-200">MANDO</span>
+                    <span class="text-[10px] text-neutral-500 uppercase tracking-widest">Original Equip.</span>
+                </div>
+                <!-- Marca: CTR -->
+                <div class="bg-neutral-950 border border-neutral-800 rounded-xl p-4 flex flex-col items-center justify-center hover:bg-[#FF2E2E]/5 transition-all duration-200">
+                    <span class="font-extrabold text-lg md:text-xl text-[#FF2E2E]">CTR</span>
+                    <span class="text-[10px] text-neutral-500 uppercase tracking-widest">Suspension Parts</span>
+                </div>
+                <!-- Marca: Tezuka -->
+                <div class="bg-neutral-950 border border-neutral-800 rounded-xl p-4 flex flex-col items-center justify-center hover:bg-[#FF2E2E]/5 transition-all duration-200">
+                    <span class="font-extrabold text-lg md:text-xl text-neutral-200">TEZUKA</span>
+                    <span class="text-[10px] text-neutral-500 uppercase tracking-widest">Japan Quality</span>
+                </div>
+                <!-- Marca: Hi-Q -->
+                <div class="bg-neutral-950 border border-neutral-800 rounded-xl p-4 flex flex-col items-center justify-center hover:bg-[#FF2E2E]/5 transition-all duration-200">
+                    <span class="font-extrabold text-lg md:text-xl text-red-500">Hi-Q</span>
+                    <span class="text-[10px] text-neutral-500 uppercase tracking-widest">Sangsin Brake</span>
+                </div>
+                <!-- Marca: WAP -->
+                <div class="
